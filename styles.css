@@ -14,11 +14,63 @@ a{color:#1B3A5C}a:hover{color:#0E2440}
 .qa .plus{transition:transform .25s ease}
 .qa[open] .plus{transform:rotate(45deg)}
 .qa[open] p{animation:pageIn .3s ease-out}
+.menu-btn{display:none}
 @media (max-width:760px){
-.site nav{flex-wrap:nowrap!important;overflow-x:auto;width:100%}
-.site nav button{flex:none;white-space:nowrap}
-.site h1{font-size:42px!important}
-.site h2{font-size:31px!important}
+.site .bar-row{padding:8px 16px!important;gap:0 12px!important}
+.site .bar-row img{width:36px!important;height:36px!important}
+.site .bar-row span{font-size:19px!important}
+.site .menu-btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;font:inherit;font-size:15px;font-weight:600;color:#1B3A5C;background:#FFFFFF;border:1px solid #CFE3F7;border-radius:999px;cursor:pointer}
+.site nav{display:none!important;width:100%}
+.site nav[data-open="yes"]{display:flex!important;flex-direction:column;align-items:stretch!important;gap:4px!important;padding:8px 0}
+.site nav button{text-align:left;padding:12px 16px!important;border-radius:12px!important}
+.site section{padding:36px 16px!important}
+.site section:has(.m-hero-pic){padding-bottom:0!important}
+.site footer{padding:20px 16px 32px!important;gap:6px!important;font-size:13px!important}
+.site h1{font-size:32px!important;line-height:1.12!important;letter-spacing:-.5px!important;margin-bottom:14px!important}
+.site h2{font-size:25px!important;line-height:1.2!important;margin-bottom:14px!important}
+.site h3{font-size:18px!important;line-height:1.3!important;margin-bottom:8px!important}
+.site h4{font-size:17px!important;margin-bottom:6px!important}
+.site p,.site li{font-size:15px!important;line-height:1.55!important}
+.site p.m-small{font-size:13px!important;line-height:1.45!important}
+.site .m-text{font-size:15px!important;line-height:1.5!important}
+.site ul,.site ol{line-height:1.5!important;gap:0!important}
+.site li+li{margin-top:6px}
+.site .m-card{padding:18px!important;border-radius:16px!important}
+.site .m-grid{gap:16px!important;grid-template-columns:minmax(0,1fr)!important}
+.site .m-gap{gap:20px!important}
+.site .m-mb{margin-bottom:20px!important}
+.site .m-mt{margin-top:20px!important}
+.site .m-stat{font-size:52px!important}
+.site .m-gap>*{flex-basis:100%!important}
+.site .m-btn{padding:13px 18px!important;font-size:15px!important}
+.site .m-pill{padding:8px 14px!important;font-size:14px!important}
+.site .m-badge{display:table!important;margin:6px 0 0!important}
+.site .m-hero-pic{padding:0 10px 10px 0!important}
+.site .m-hero-pic>div:first-child{top:10px!important;left:10px!important;border-radius:20px!important}
+.site .m-hero-pic>div:last-child{padding:12px!important;border-radius:20px!important}
+.site .m-hero-pic img{border-radius:12px!important}
+.site video{border-radius:12px!important}
+.site .m-step{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:baseline}
+.site .m-step>div{font-size:20px!important}
+.site .m-step h3{margin:0!important}
+.site .m-step p{grid-column:1/-1}
+.site .m-seam{display:grid;grid-template-columns:64px 1fr;gap:0 14px;align-items:center;padding:14px 18px!important}
+.site .m-seam svg{grid-row:1/3}
+.site .m-seam p{margin:0!important}
+.site .m-photo{max-width:none!important;display:flex;gap:14px;align-items:center}
+.site .m-photo img{width:128px!important;flex:none;border-radius:12px!important}
+.site .m-photo figcaption{margin:0!important;font-size:14px}
+.site .m-bladder{height:56px!important}
+.site table{min-width:0!important;font-size:14px!important}
+.site th,.site td{padding:10px 6px!important;overflow-wrap:break-word}
+.site .m-avatar{width:64px!important;height:64px!important}
+.site .m-contact{padding:24px 18px!important;border-radius:20px!important;box-shadow:6px 6px 0 #F9C9D6!important}
+.site summary{padding:14px 16px!important;font-size:16px!important}
+.site .qa p{padding:0 16px 16px!important}
+}
+@media (max-width:370px){
+.site table{font-size:12.5px!important}
+.site th,.site td{padding:8px 3px!important}
 }
 @media (prefers-reduced-motion:reduce){
 .site section,.bar,.qa[open] p{animation:none}

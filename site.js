@@ -5,6 +5,14 @@
   var all = function (sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); };
   var one = function (sel) { return document.querySelector(sel); };
 
+  // --- Phone menu ---
+  function setMenu(open) {
+    var b = one('.menu-btn');
+    b.setAttribute('aria-expanded', open);
+    b.textContent = open ? 'Close' : 'Menu';
+    one('#main-menu').dataset.open = open ? 'yes' : 'no';
+  }
+
   // --- Pages ---
   function go(page) {
     all('[data-page]').forEach(function (el) { el.hidden = el.dataset.page !== page; });
@@ -15,6 +23,7 @@
       b.style.background = active ? (contact ? '#B04A6E' : '#CFE3F7') : (contact ? '#1B3A5C' : 'transparent');
       b.style.color = contact ? '#FFFFFF' : '#1B3A5C';
     });
+    setMenu(false);
     window.scrollTo(0, 0);
   }
 
@@ -79,6 +88,7 @@
   }
 
   // --- Wire everything up ---
+  one('.menu-btn').addEventListener('click', function () { setMenu(one('#main-menu').dataset.open !== 'yes'); });
   all('[data-go]').forEach(function (b) { b.addEventListener('click', function () { go(b.dataset.go); }); });
   all('[data-preset]').forEach(function (b) {
     b.addEventListener('click', function () { setLevels(b.dataset.preset.split(',').map(Number)); });
